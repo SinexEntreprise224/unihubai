@@ -1,0 +1,25 @@
+{
+    "flutter":{
+        "platforms":{
+            "android":{
+                "default":{
+                    "projectId":"uni-hub-ai-26e43",
+                    "appId":"1:61182545842:android:0956d8c4067a0237789eab",
+                    "fileOutput":"android/app/google-services.json"
+                }
+            },
+            "dart":{
+                "lib/firebase_options.dart":{
+                    "projectId":"uni-hub-ai-26e43",
+                    "configurations":{
+                        "android":"1:61182545842:android:0956d8c4067a0237789eab",
+                        "ios":"1:61182545842:ios:962705b3bf703393789eab",
+                        "macos":"1:61182545842:ios:962705b3bf703393789eab",
+                        "web":"1:61182545842:web:32d910136a0c4497789eab",
+                        "windows":"1:61182545842:web:7127ed3e6dfbd546789eab"
+                    }
+                }
+            }
+        }
+    }
+}

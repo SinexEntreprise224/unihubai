@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "61182545842",
+    "project_id": "uni-hub-ai-26e43",
+    "storage_bucket": "uni-hub-ai-26e43.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:61182545842:android:0956d8c4067a0237789eab",
+        "android_client_info": {
+          "package_name": "com.example.unihubai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAoBBf3vgJQ8fWhWRsgqioOikNo9VuoUmc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
